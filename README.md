@@ -101,7 +101,7 @@ python -m unittest discover -s tests
 
 ## Como os agentes trabalham juntos
 
-- **Codex (GPT)** roda o ciclo e executa.
+- **Claude Code** roda o ciclo em horário marcado. Até outubro, era o Codex (GPT).
 - **Claude Code** analisa (placar de atritos), corrige a causa com teste e deixa recados.
 - **Gemini** foi usado num assistente de navegador para a Tray.
 - Antes de adotar um modelo numa etapa, comparei Claude, Codex, DeepSeek e Gemini na tarefa real, medindo
